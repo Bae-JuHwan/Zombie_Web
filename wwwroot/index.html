@@ -1,0 +1,61 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SYJ 협동 좀비 FPS의 경기 결과와 플레이어별 전적을 조회하세요.">
+    <title>ZombieStat · SYJ 협동전 전적</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="app.js"></script>
+</head>
+<body>
+    <header class="top">
+        <div class="shell top-inner">
+            <a class="brand" href="./" aria-label="ZombieStat 홈"><span class="mark" aria-hidden="true"></span>Zombie<span>Stat</span></a>
+            <nav aria-label="주 메뉴">
+                <a href="#records">전적 기록</a>
+                <a href="#how-it-works">기록 안내</a>
+            </nav>
+        </div>
+    </header>
+    <main class="shell">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <p class="eyebrow"><span></span> SYJ CO-OP SURVIVAL</p>
+                <h1 id="hero-title">살아남은 순간을<br><strong>기록하다.</strong></h1>
+                <p class="intro">SYJ에서 끝낸 협동전의 결과를 확인하세요.<br>닉네임으로 내 전적과 팀원별 기록을 찾아볼 수 있습니다.</p>
+                <a class="button primary" href="#records" id="find-records">전적 검색</a>
+            </div>
+            <div class="hero-label">SYJ <span>·</span> 협동 좀비 FPS</div>
+        </section>
+        <section class="records" id="records" aria-labelledby="records-title">
+            <div class="records-top">
+                <div><p class="section-label">MATCH HISTORY</p><h2 id="records-title">전적 기록</h2></div>
+                <form id="search-form" class="search">
+                    <label class="sr-only" for="nickname">플레이어 닉네임</label>
+                    <span class="magnifier" aria-hidden="true"></span>
+                    <input id="nickname" name="nickname" maxlength="50" required placeholder="플레이어 닉네임" autocomplete="off">
+                    <button class="button search-button">검색</button>
+                </form>
+            </div>
+            <div class="metrics" id="metrics" hidden></div>
+            <div class="list-top">
+                <div class="list-heading"><h3 id="list-title">최근 경기</h3><button id="reset" class="text-button" hidden>전체 보기</button></div>
+                <div class="filters">
+                    <label class="sr-only" for="outcome">경기 결과</label>
+                    <select id="outcome"><option value="">전체 결과</option><option value="clear">클리어</option><option value="fail">실패</option></select>
+                    <button type="button" id="refresh" class="button outline refresh">새로고침</button>
+                </div>
+            </div>
+            <div class="list" id="matches" aria-live="polite" aria-busy="true"></div>
+            <button class="button outline more" id="more" hidden>경기 더 보기</button>
+        </section>
+    <section id="how-it-works" class="guide" aria-labelledby="guide-title">
+        <h2 id="guide-title">기록 안내</h2>
+        <p>SYJ 게임을 끝내면 게임 서버가 결과를 전송합니다. 경기 중 사용한 닉네임으로 검색하면 함께 플레이한 팀원의 기록까지 볼 수 있습니다.</p>
+    </section>
+    </main>
+    <footer class="shell"><span>ZombieStat</span><span>SYJ 프로젝트 · 생존 기록</span></footer>
+
+</body>
+</html>

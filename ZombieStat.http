@@ -1,0 +1,26 @@
+@ZombieStat_HostAddress = https://localhost:7207
+
+POST {{ZombieStat_HostAddress}}/api/match
+Content-Type: application/json
+
+{
+  "playTime": 1300,
+  "cleared": true,
+  "players": [
+    {
+      "nickname": "Juhwan",
+      "zombieKills": 50,
+      "damage": 8200
+    },
+    {
+      "nickname": "Player6",
+      "zombieKills": 33,
+      "damage": 6100
+    },
+    {
+      "nickname": "Player7",
+      "zombieKills": 29,
+      "damage": 5400
+    }
+  ]
+}
