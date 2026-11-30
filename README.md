@@ -1,6 +1,12 @@
-﻿# ZombieStat
+# ZombieStat
 
 Unreal Engine으로 만든 SYJ 협동 좀비 FPS의 경기 기록을 저장하고 조회하는 ASP.NET Core 웹입니다.
+
+## 온라인 데모
+
+[ZombieStat 데모 열기](https://bae-juhwan.github.io/Zombie_Web/)
+
+**레이븐 전적 보기**를 누르거나 닉네임을 검색하면 예시 경기와 참가자별 기록을 확인할 수 있습니다. 데모는 가상 전적을 사용합니다.
 
 ## 실행
 
